@@ -1,0 +1,23 @@
+{
+  "projectTitle": "OpenSCQ30",
+  "description": "Cross-platform open-source Rust library, CLI, and GUI for controlling Soundcore Bluetooth headphones and earbuds.",
+  "folders": [
+    "docs",
+    "lib",
+    "cli",
+    "gui"
+  ],
+  "excludeFolders": [
+    ".git",
+    "target",
+    "build",
+    "node_modules"
+  ],
+  "excludeFiles": [
+    "Cargo.lock"
+  ],
+  "rules": [
+    "Use documented openscq30-lib device abstractions and CLI commands rather than raw RFCOMM packet bytes.",
+    "Keep protocol handlers and EQ/ANC state transitions consistent across CLI and GUI frontends."
+  ]
+}
